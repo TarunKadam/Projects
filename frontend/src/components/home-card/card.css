@@ -1,0 +1,195 @@
+.container {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: #fab869;
+  margin-top: 20px;
+  border-radius: 50px;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #131325;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 2.5rem;
+  font-style: italic;
+  font-weight: bold;
+  margin-top: 0px;
+  color: #4a615d;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.home-card-wrapper {
+  width: 300px;
+  height: 380px;
+  box-sizing: border-box;
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background: #ffe4b2;
+  border-radius: 16px;
+  overflow: hidden;
+  margin: auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.home-card:hover {
+  transform: none;
+}
+
+.card-image {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  background: #f5f5f5;
+  display: flex;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  width: 100%;
+  height: 100px;
+  background-color: #1e1b2e;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #ffe4b2;
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+}
+
+.info1 {
+  font-size: 14px;
+  color: #d0c7a8;
+  margin: 0;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icon {
+  color: #ffe4b2;
+  font-size: 16px;
+  margin-right: 6px;
+}
+
+.view-button {
+  margin-top: 2.5rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  border-radius: 25px;
+  font-size: 1rem;
+  background: #131325;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.view-button:hover {
+  background: linear-gradient(to right, #234463, #567ca2);
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  .home-card-wrapper {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 0 auto 1.5rem;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .home-card {
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .card-image {
+    height: 90vw;
+    max-height: 320px;
+    min-height: 180px;
+  }
+
+  .card-content {
+    height: auto;
+    padding: 12px;
+  }
+
+  .card-content h3 {
+    font-size: 1.3rem;
+  }
+
+  .info1 {
+    font-size: 1rem;
+    margin-top: -0.5rem;
+  }
+}
+
+@media (max-width: 450px) {
+  .home-card-wrapper {
+    width: 100%;
+    max-width: 100vw;
+    min-width: 0;
+    padding: 0 2px;
+  }
+}
