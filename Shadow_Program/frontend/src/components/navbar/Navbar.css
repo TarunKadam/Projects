@@ -1,0 +1,181 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f2d298;
+  padding: 0.8rem 1rem;
+  top: 0;
+  position: sticky;
+  z-index: 1000;
+  height: 85px;
+  color: white;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sarc-logo {
+  width: 60px;
+  height: 60px;
+  margin-right: 10px;
+  vertical-align: middle;
+  border-radius: 50%;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .Logo {
+  text-decoration: none;
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #131325;
+  transition: color 0.3s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #01162b;
+  font-size: 1.2rem;
+  position: relative;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+
+.nav-links li a:not(.register)::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: #131325;
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:not(.register):hover::after {
+  width: 100%;
+}
+
+
+/* Unified button styles */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 6px 14px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.1s ease;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn:focus {
+  outline: none;
+}
+
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Register button - filled style */
+.register {
+  background-color: #fab869;
+  color: #131325 !important;
+}
+
+.register:hover {
+  background-color: #e0e0e0;
+  color: black !important;
+}
+
+/* Hamburger button */
+.hamburger {
+  background-color: transparent;
+  color: #000000;
+  font-size: 1.6rem;
+  padding: 5px;
+  display: none;
+  cursor: pointer;
+  border: none;
+  user-select: none;
+}
+
+.hamburger:hover {
+  background-color: #e0e0e0;
+}
+
+.hamburger:focus {
+  outline: none;
+}
+
+@media (max-width: 900px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+
+    background-color: #01162bd2;
+    backdrop-filter: blur(10px);
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 0;
+    gap: 1rem;
+    box-shadow: 2px white;
+  }
+
+  .nav-links li {
+    padding: 0;
+    width: auto;
+  }
+
+  .nav-links li a {
+    color: #f2d298;
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .nav-links li a:not(.register)::after {
+    display: none;
+  }
+
+
+  .nav-links .register {
+    width: auto;
+    padding: 8px 24px;
+    font-size: 1.2rem;
+  }
+}
